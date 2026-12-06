@@ -1,6 +1,6 @@
 # SigmaOS Agent CLI & Runtime Suite (`SigmaOS-agent-cli`)
 
-Universal AI & Agentic Suite for SigmaOS and Omarchy Linux (Omarchy 4+ Parity).
+Universal AI & Agentic Suite for SigmaOS.
 
 ---
 

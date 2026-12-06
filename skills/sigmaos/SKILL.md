@@ -1,9 +1,9 @@
 ---
 name: sigmaos
-description: Self-tailoring agentic skill for navigating, diagnosing, configuring, and extending the SigmaOS & Omarchy Linux ecosystem.
+description: Self-tailoring agentic skill for navigating, diagnosing, configuring, and extending the SigmaOS ecosystem.
 ---
 
-# SigmaOS & Omarchy Agent Skill
+# SigmaOS Agent Skill
 
 This skill instructs autonomous AI coding agents (`claude`, `codex`, `opencode`, `agy`, etc.) how to interact with SigmaOS.
 
@@ -27,12 +27,10 @@ This skill instructs autonomous AI coding agents (`claude`, `codex`, `opencode`,
      - `sigmaos-theme-install`: Community themes installer and previewer.
      - `sigmaos-hyprshot`: Screenshot tool with region/window/output, swappy annotations, and clipboard.
      - `sigmaos-tpm`: TPM2 security manager, SecureBoot status, and LUKS auto-unlock.
-     - `sigmaos-dev-stack`: Provision developer runtime stacks (Mise, Docker, Rails, Laravel, Node.js).
      - `sigmaos-default-editor`: System-wide editor switcher (`nvim`, `code`, `cursor`, `zed`, `helix`, etc.).
      - `sigmaos-default-terminal`: Default terminal switcher (`foot`, `alacritty`, `ghostty`, `kitty`).
      - `sigmaos-crash-diagnostics`: Inspect `systemd-coredump` traces.
      - `sigmaos-local-ai`: Manage Ollama and LM Studio local GPU inference.
-     - `omarchy`: Universal 100% drop-in command dispatcher for all sovereign tooling.
 
 3. **Desktop Session & Compositor**:
    - Compositor: Hyprland with dynamic tiling, fractional scaling, and overshot bezier animations.

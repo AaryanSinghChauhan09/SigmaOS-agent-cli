@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# sigmaos-agent — Universal Coding Agent Launcher & Switcher (Omarchy 4+ Parity)
+# sigmaos-agent — Universal Coding Agent Launcher & Switcher
 # Lazy-loads and dispatches commands to developer coding agents:
 # claude, codex, opencode, agy, copilot, crush, grok, pi, omp, ori
 #
@@ -51,7 +51,7 @@ shift 2>/dev/null || true
 
 case "$cmd" in
   list)
-    echo -e "\n${BOLD}${CYAN}  SigmaOS Supported Coding Agents (Omarchy 4+ Parity)${RESET}\n"
+    echo -e "\n${BOLD}${CYAN}  SigmaOS Supported Coding Agents ${RESET}\n"
     local def
     def=$(get_default_agent)
     for entry in "${AGENTS[@]}"; do
