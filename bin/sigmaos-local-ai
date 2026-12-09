@@ -72,9 +72,11 @@ case "$cmd" in
     target="${1:-ollama}"
     case "$target" in
       ollama)
-        info "Installing Ollama on Arch/SigmaOS..."
+        info "Installing Ollama..."
         if command -v pacman &>/dev/null; then
           sudo pacman -S --needed ollama
+        elif command -v apt-get &>/dev/null; then
+          sudo apt-get install -y ollama
         else
           curl -fsSL https://ollama.com/install.sh | sh
         fi
