@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-cli-maintenance
-description: Maintain SigmaOS-agent-cli (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-cli (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-cli Maintenance & Parity Skill
