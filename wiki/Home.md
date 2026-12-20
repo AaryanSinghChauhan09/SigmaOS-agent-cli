@@ -1,6 +1,6 @@
 # SigmaOS-agent-cli
 
-GitHub description is a placeholder; component scope remains unclassified.
+Universal AI & Agentic Suite for SigmaOS.
 
 ## Overview
 
