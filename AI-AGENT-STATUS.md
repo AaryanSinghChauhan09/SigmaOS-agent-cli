@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-agent-cli
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Universal AI & Agentic Suite for SigmaOS
 - **Implementation:** Rust — 2 source file(s), ~230 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
