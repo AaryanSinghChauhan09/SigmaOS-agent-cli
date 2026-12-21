@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-agent-cli"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Universal AI & Agentic Suite for SigmaOS"
 version = "0.1.0"
 tier = 4
 

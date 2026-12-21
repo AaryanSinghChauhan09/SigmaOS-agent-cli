@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-agent-cli
 - **Description:** GitHub description is a placeholder; component scope remains unclassified.
-- **Implementation:** Rust crate — 2 source file(s), ~230 LOC
+- **Implementation:** Rust — 2 source file(s), ~230 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
