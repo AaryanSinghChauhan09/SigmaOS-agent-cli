@@ -15,4 +15,4 @@ date = "2026-12-08"
 note = "Identical 128-line Supervisor scaffold consolidated into SigmaOS-herdr (working agent runtime); repo archived (reversible via unarchive)."
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
